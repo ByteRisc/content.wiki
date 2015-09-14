@@ -1,1 +1,0 @@
-USB Peripherals Support List
