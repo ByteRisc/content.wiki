@@ -13,3 +13,4 @@ Number | item
 ###third
 I made you say "my tutu"
 
+[page2](https://github.com/ByteRisc/content/wiki/page2)
